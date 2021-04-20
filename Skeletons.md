@@ -1,1 +1,0 @@
-Skeletons are the basis for detecting and predicting joint positions and angles.
